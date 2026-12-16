@@ -1,0 +1,65 @@
+name: Build Luna APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: 'Branch to build'
+        required: true
+        default: 'luna-rebuild'
+      flavor:
+        description: 'Build flavor (debug or release)'
+        required: true
+        default: 'debug'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.branch }}
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Restore Gradle cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle.kts', '**/gradle/libs.versions.toml') }}
+          restore-keys: |
+            ${{ runner.os }}-gradle-
+
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
+      - name: Build ${{ github.event.inputs.flavor }} APK
+        run: ./gradlew assemble${{ github.event.inputs.flavor }} --no-daemon
+
+      - name: Find APK files
+        run: find app/build/outputs/apk -name "*.apk" -type f
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: luna-${{ github.event.inputs.flavor }}-apk
+          path: app/build/outputs/apk/**/*.apk
+          retention-days: 7
+
+      - name: Print build summary
+        run: |
+          echo "Luna APK build complete!"
+          echo "Branch: ${{ github.event.inputs.branch }}"
+          echo "Flavor: ${{ github.event.inputs.flavor }}"
+          echo "Check the artifact download above for your APK."
