@@ -1,13 +1,49 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <!-- Gothic Luna Icon - Portrait with magenta accents -->
     <path
-        android:fillColor="#FFDAB9"
-        android:pathData="M0,0h108v108h-108z" />
+        android:fillColor="#1a0a2e"
+        android:pathData="M120,120m-110,0a110,110 0,1,1 220,0a110,110 0,1,1 -220,0" />
+    
+    <!-- Moon crescent in upper right -->
     <path
-        android:fillColor="#FFA07A"
-        android:pathData="M54,30 C40,30 30,40 30,54 C30,68 40,78 54,78 C68,78 78,68 78,54 C78,40 68,30 54,30Z M54,48 C58,48 62,52 62,56 C62,60 58,64 54,64 C50,64 46,60 46,56 C46,52 50,48 54,48Z" />
+        android:fillColor="#e8d5f7"
+        android:pathData="M170,70 A30,30 0 1,1 155,85 A20,20 0 1,0 170,70" />
+    
+    <!-- Face silhouette -->
+    <path
+        android:fillColor="#2d1b3d"
+        android:pathData="M120,180 Q80,180 70,140 Q65,110 85,85 Q105,60 120,55 Q135,60 155,85 Q175,110 170,140 Q160,180 120,180" />
+    
+    <!-- Hair -->
+    <path
+        android:fillColor="#0d0d0d"
+        android:pathData="M70,140 Q60,120 75,100 Q85,80 105,70 Q120,65 135,70 Q155,80 165,100 Q180,120 170,140" />
+    
+    <!-- Magenta hair streaks -->
+    <path android:fillColor="#ff00aa" android:pathData="M85,115 Q90,105 100,100 Q110,105 105,115" />
+    <path android:fillColor="#ff00aa" android:pathData="M135,115 Q140,105 150,100 Q160,105 155,115" />
+    
+    <!-- Eyes -->
+    <path android:fillColor="#1a0a2e" android:pathData="M95,105 Q95,100 105,100 Q110,100 110,105 Q110,110 105,110 Q95,110 95,105" />
+    <path android:fillColor="#1a0a2e" android:pathData="M130,105 Q130,100 145,100 Q150,100 150,105 Q150,110 145,110 Q130,110 130,105" />
+    
+    <!-- Purple irises -->
+    <path android:fillColor="#a855f7" android:pathData="M100,104 Q100,102 106,102 Q108,102 108,104 Q108,106 106,106 Q100,106 100,104" />
+    <path android:fillColor="#a855f7" android:pathData="M135,104 Q135,102 141,102 Q143,102 143,104 Q143,106 141,106 Q135,106 135,104" />
+    
+    <!-- Lips -->
+    <path android:fillColor="#ff3388" android:pathData="M110,128 Q120,125 130,128 Q125,132 120,133 Q115,132 110,128" />
+    
+    <!-- Cross earrings -->
+    <path android:fillColor="#c0c0c0" android:pathData="M70,105 L70,120 M67,112 L73,112" />
+    <path android:fillColor="#c0c0c0" android:pathData="M170,105 L170,120 M167,112 L173,112" />
+    
+    <!-- Choker with cross -->
+    <path android:fillColor="#0d0d0d" android:pathData="M85,150 Q120,145 155,150" />
+    <path android:fillColor="#c0c0c0" android:pathData="M115,148 L115,158 M112,151 L118,151" />
 </vector>
