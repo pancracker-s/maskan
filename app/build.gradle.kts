@@ -16,7 +16,7 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "com.lunaos.app"
+    namespace = "app.maskan.chat"
     compileSdk = 36
 
     defaultConfig {
