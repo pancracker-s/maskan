@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.Luna" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Luna" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#C026D3</item>
+        <item name="android:colorPrimaryDark">#160A24</item>
+        <item name="android:colorAccent">#A855F7</item>
+        <item name="android:windowBackground">#160A24</item>
+        <item name="android:statusBarColor">#160A24</item>
+        <item name="android:navigationBarColor">#160A24</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
 </resources>
